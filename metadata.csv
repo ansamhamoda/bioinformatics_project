@@ -1,0 +1,5 @@
+sample_id,class_label,disease_type
+healthy_01,0,none
+healthy_02,0,none
+cancer_01,1,breast_cancer
+cancer_02,1,breast_cancer
